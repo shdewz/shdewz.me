@@ -11,6 +11,8 @@ services:
     networks:
       - nginx-proxy
     restart: unless-stopped
+    volumes:
+      - ./config:/usr/share/nginx/html/config:ro
 
 networks:
   nginx-proxy:
